@@ -27,7 +27,7 @@ variable "project_name" {
 
 
 variable "contact_email" {
-  type        = string
+  type        = list(string)
   description = "Email address used for activations"
 }
 

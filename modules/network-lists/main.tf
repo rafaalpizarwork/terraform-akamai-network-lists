@@ -65,7 +65,7 @@ resource "akamai_networklist_activations" "ip_block_list_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.ip_block_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "ip_block_list_exceptions_staging" {
@@ -73,7 +73,7 @@ resource "akamai_networklist_activations" "ip_block_list_exceptions_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.ip_block_list_exceptions.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "geo_block_list_staging" {
@@ -81,7 +81,7 @@ resource "akamai_networklist_activations" "geo_block_list_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.geo_block_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "security_bypass_list_staging" {
@@ -89,7 +89,7 @@ resource "akamai_networklist_activations" "security_bypass_list_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.security_bypass_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "rate_bypass_list_staging" {
@@ -97,7 +97,7 @@ resource "akamai_networklist_activations" "rate_bypass_list_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.rate_bypass_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "pragma_exceptions_staging" {
@@ -105,7 +105,7 @@ resource "akamai_networklist_activations" "pragma_exceptions_staging" {
   network             = "STAGING"
   sync_point          = akamai_networklist_network_list.pragma_exceptions.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 ## Production activations
@@ -114,7 +114,7 @@ resource "akamai_networklist_activations" "ip_block_list_production" {
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.ip_block_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "ip_block_list_exceptions_production" {
@@ -122,7 +122,7 @@ resource "akamai_networklist_activations" "ip_block_list_exceptions_production" 
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.ip_block_list_exceptions.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "geo_block_list_production" {
@@ -130,7 +130,7 @@ resource "akamai_networklist_activations" "geo_block_list_production" {
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.geo_block_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "security_bypass_list_production" {
@@ -138,7 +138,7 @@ resource "akamai_networklist_activations" "security_bypass_list_production" {
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.security_bypass_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "rate_bypass_list_production" {
@@ -146,7 +146,7 @@ resource "akamai_networklist_activations" "rate_bypass_list_production" {
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.rate_bypass_list.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }
 
 resource "akamai_networklist_activations" "pragma_exceptions_production" {
@@ -154,5 +154,5 @@ resource "akamai_networklist_activations" "pragma_exceptions_production" {
   network             = "PRODUCTION"
   sync_point          = akamai_networklist_network_list.pragma_exceptions.sync_point
   notes               = "Automated Terraform push"
-  notification_emails = [var.email]
+  notification_emails = var.email
 }

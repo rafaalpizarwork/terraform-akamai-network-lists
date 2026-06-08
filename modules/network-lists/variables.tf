@@ -9,7 +9,7 @@ variable "group_id" {
 }
 
 variable "email" {
-    type = string
+    type = list(string)
     description = "Email address used for activations"
 }
 
