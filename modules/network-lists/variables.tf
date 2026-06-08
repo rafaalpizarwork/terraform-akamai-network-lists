@@ -48,7 +48,7 @@ variable "rate_bypass_list" {
     default = []
 }
 
-variable "pragma_exceptions" {
+variable "pragma_exceptions_list" {
     type = list
     description = "Pragma Removal Exceptions IPs"
     default = []

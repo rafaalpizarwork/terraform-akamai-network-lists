@@ -12,6 +12,6 @@ module "network-lists" {
   geo_block_list           = var.geo_block_list
   security_bypass_list     = var.security_bypass_list
   rate_bypass_list         = var.rate_bypass_list
-  pragma_exceptions        = var.pragma_exceptions
+  pragma_exceptions_list   = var.pragma_exceptions_list
   email                    = var.contact_email
 }

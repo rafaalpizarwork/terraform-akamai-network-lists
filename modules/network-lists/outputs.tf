@@ -18,6 +18,6 @@ output "rate_bypass_list_id" {
   value = akamai_networklist_network_list.rate_bypass_list.id
 }
 
-output "pragma_exceptions_id" {
-  value = akamai_networklist_network_list.pragma_exceptions.id
+output "pragma_exceptions_list_id" {
+  value = akamai_networklist_network_list.pragma_exceptions_list.id
 }

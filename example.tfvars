@@ -1,13 +1,13 @@
-edgerc_path              = "~/.edgerc"
-edgerc_section           = "default"
+edgerc_path    = "~/.edgerc"
+edgerc_section = "default"
 
-contract_id              = ""
-group_name               = ""
+contract_id = ""
+group_name  = ""
 
-project_name             = ""
-contact_email            = [""]
+project_name  = ""
+contact_email = [""]
 
-pragma_exceptions        = []
+pragma_exceptions_list   = []
 geo_block_list           = []
 ip_block_list            = []
 ip_block_list_exceptions = []

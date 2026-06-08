@@ -48,14 +48,14 @@ resource "akamai_networklist_network_list" "rate_bypass_list" {
   list        = var.rate_bypass_list
 }
 
-resource "akamai_networklist_network_list" "pragma_exceptions" {
+resource "akamai_networklist_network_list" "pragma_exceptions_list" {
   name        = "${var.prefix} - Pragma Removal Exceptions"
   type        = "IP"
   description = "Pragma header removal exceptions for config ${var.prefix}"
   mode        = "APPEND"
   contract_id = var.contract_id
   group_id    = var.group_id
-  list        = var.pragma_exceptions
+  list        = var.pragma_exceptions_list
 }
 
 
@@ -100,10 +100,10 @@ resource "akamai_networklist_activations" "rate_bypass_list_staging" {
   notification_emails = var.email
 }
 
-resource "akamai_networklist_activations" "pragma_exceptions_staging" {
-  network_list_id     = akamai_networklist_network_list.pragma_exceptions.network_list_id
+resource "akamai_networklist_activations" "pragma_exceptions_list_staging" {
+  network_list_id     = akamai_networklist_network_list.pragma_exceptions_list.network_list_id
   network             = "STAGING"
-  sync_point          = akamai_networklist_network_list.pragma_exceptions.sync_point
+  sync_point          = akamai_networklist_network_list.pragma_exceptions_list.sync_point
   notes               = "Automated Terraform push"
   notification_emails = var.email
 }
@@ -149,10 +149,10 @@ resource "akamai_networklist_activations" "rate_bypass_list_production" {
   notification_emails = var.email
 }
 
-resource "akamai_networklist_activations" "pragma_exceptions_production" {
-  network_list_id     = akamai_networklist_network_list.pragma_exceptions.network_list_id
+resource "akamai_networklist_activations" "pragma_exceptions_list_production" {
+  network_list_id     = akamai_networklist_network_list.pragma_exceptions_list.network_list_id
   network             = "PRODUCTION"
-  sync_point          = akamai_networklist_network_list.pragma_exceptions.sync_point
+  sync_point          = akamai_networklist_network_list.pragma_exceptions_list.sync_point
   notes               = "Automated Terraform push"
   notification_emails = var.email
 }
